@@ -1,20 +1,16 @@
 package com.codewithmosh.store.controllers;
 
 import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.RequestMapping;
 
 @Controller
 public class HomeController
 {
     @RequestMapping("/")
-    public String index()
+    public String index(Model model)
     {
-        return "index.html";
-    }
-    
-    @RequestMapping("/hello")
-    public String sayHello()
-    {
+        model.addAttribute("name", "Prajwal");
         return "index.html";
     }
 }
